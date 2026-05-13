@@ -1,0 +1,53 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+
+	<servlet>
+	    <servlet-name>edit</servlet-name>
+	    <servlet-class>com.inventory.servlet.EditProductServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>edit</servlet-name>
+	    <url-pattern>/edit</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	    <servlet-name>updateProduct</servlet-name>
+	    <servlet-class>com.inventory.servlet.UpdateProductServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>updateProduct</servlet-name>
+	    <url-pattern>/updateProduct</url-pattern>
+	</servlet-mapping>
+	
+    <servlet>
+        <servlet-name>AddProductServlet</servlet-name>
+        <servlet-class>com.inventory.servlet.AddProductServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddProductServlet</servlet-name>
+        <url-pattern>/addProduct</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>DeleteProductServlet</servlet-name>
+        <servlet-class>com.inventory.servlet.DeleteProductServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteProductServlet</servlet-name>
+        <url-pattern>/delete</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewProductsServlet</servlet-name>
+        <servlet-class>com.inventory.servlet.ViewProductsServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ViewProductsServlet</servlet-name>
+        <url-pattern>/viewProducts</url-pattern>
+    </servlet-mapping>
+
+</web-app>
